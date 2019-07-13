@@ -8,6 +8,6 @@
 
 * [在Windows下编译QuickJS](在Windows下编译QuickJS)
 
-* 在Linux下编译QuickJS
+* [在Linux下编译QuickJS](在Linux下编译QuickJS)
 
 ### 文章
