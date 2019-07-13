@@ -1,0 +1,1 @@
+本文介绍如何在Windows下依赖msys2编译QuickJS。
