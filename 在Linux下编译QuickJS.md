@@ -1,0 +1,1 @@
+本文介绍在Linux（Ubuntu）下编译QuickJS
