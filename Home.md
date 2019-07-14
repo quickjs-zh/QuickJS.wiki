@@ -11,3 +11,5 @@
 * [在Linux下编译QuickJS](在Linux下编译QuickJS)
 
 ### 文章
+
+* [Fabrice-Bellard和他的QuickJS-JavaScript引擎](Fabrice-Bellard和他的QuickJS-JavaScript引擎)
