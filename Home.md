@@ -13,3 +13,5 @@
 ### 文章
 
 * [Fabrice-Bellard和他的QuickJS-JavaScript引擎](Fabrice-Bellard和他的QuickJS-JavaScript引擎)
+
+* [JavaScript：ES2019中的新功能](JavaScript：ES2019中的新功能)
