@@ -15,3 +15,5 @@
 * [Fabrice-Bellard和他的QuickJS-JavaScript引擎](Fabrice-Bellard和他的QuickJS-JavaScript引擎)
 
 * [JavaScript：ES2019中的新功能](JavaScript：ES2019中的新功能)
+
+* [使用C语言为QuickJS开发一个原生模块](使用C语言为QuickJS开发一个原生模块)
