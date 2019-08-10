@@ -11,7 +11,7 @@
 由于Windows下目前只支持32位系统编译，这里我们安装32位系统的编译环境
 
 ```
-# pacman -S mingw-w64-i386-toolchain
+# pacman -S mingw-w64-i686-toolchain
 # pacman -S mingw-w64-i686-dlfcn
 # pacman -S make
 ```
