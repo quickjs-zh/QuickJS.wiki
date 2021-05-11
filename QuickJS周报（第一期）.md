@@ -38,6 +38,7 @@ ZLG 开源 GUI 引擎 awtk 针对大神 Bellard 开源 JS 引擎 quickjs 的绑�
 ## QuickJS的Zig实现
 地址：https://github.com/KallynGowdy/zigjs
 
+## 资源
 QuickJS中文社区（https://github.com/quickjs-zh/）
 
 QuickJS QQ群：598609506。
