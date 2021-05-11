@@ -17,3 +17,7 @@
 * [JavaScript：ES2019中的新功能](JavaScript：ES2019中的新功能)
 
 * [使用C语言为QuickJS开发一个原生模块](使用C语言为QuickJS开发一个原生模块)
+
+### 周报
+
+* [第一期 2021-05-11](QuickJS周报（第一期）)
